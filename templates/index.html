@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Car Price Prediction (Lasso)</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="card">
+    <h1>Car Price Prediction</h1>
+    <form action="/predict" method="post" class="form">
+      <label>Car Name</label>
+      <select name="car_name" required>
+        {% for v in car_names %}
+          <option value="{{ v }}">{{ v }}</option>
+        {% endfor %}
+      </select>
+
+      <label>Car Color</label>
+      <select name="car_color" required>
+        {% for v in car_colors %}
+          <option value="{{ v }}">{{ v }}</option>
+        {% endfor %}
+      </select>
+
+      <label>Fuel Type</label>
+      <select name="fuel_type" required>
+        {% for v in fuel_types %}
+          <option value="{{ v }}">{{ v }}</option>
+        {% endfor %}
+      </select>
+
+      <label>Owner Type</label>
+      <select name="owner_type" required>
+        {% for v in owner_types %}
+          <option value="{{ v }}">{{ v }}</option>
+        {% endfor %}
+      </select>
+
+      <button type="submit">Predict Price</button>
+    </form>
+
+    {% if prediction %}
+      <div class="result">{{ prediction }}</div>
+    {% endif %}
+  </div>
+</body>
+</html>

@@ -1,0 +1,21 @@
+Car_Name,Car_Color,	Fuel_Type,	KM_Driven,	Year,	Transmission,Owner_Type,	Price
+Maruti Swift,	White,	Petrol,	35000,	2019,	Manual,	First,	480000
+Hyundai i20,	Red	,Diesel,	52000,	2018,	Manual,	Second,	550000
+Tata Nexon	,Blue,	Petrol,	21000	,2021,	Manual	,First,	800000
+Mahindra XUV500	,Black,	Diesel,	64000,	2017,	Manual,	First,	1200000
+Honda City,	Grey,	Petrol,	40000,	2020,	Automatic,	First,	950000
+Kia Seltos	,White,	Diesel,	18000,	2022,	Automatic,	First,	1500000
+Toyota Innova Crysta,	Silver,	Diesel,	75000,	2016,	Manual,	Second,	1450000
+Ford EcoSport,	Blue,	Petrol	,50000,	2018,	Manual	,First	,750000
+Renault Kwid	,Orange,	Petrol,	12000,	2021,	Manual,	First,	400000
+Skoda Superb	,Black	,Petrol,	30000,	2019	,Automatic,	First,	2800000
+Jeep Compass,	White	,Diesel,	42000,	2018,	Automatic,	First,	1850000
+Nissan Magnite,	Red,	Petrol,	9000,	2023,	Manual,	First	,650000
+Volkswagen Polo,	Blue,	Petrol,	37000,	2019,Manual,	First,	600000
+MG Hector,	White,	Diesel,	25000,	2020,	Automatic,	First,	1600000
+Maruti Baleno,	Grey,	Petrol,	27000,	2021,	Manual,	First,	700000
+Hyundai Creta,Red,	Diesel,	15000,	2022,	Automatic,	First,	1400000
+Tata Harrier,	Blue,	Diesel,	31000,	2020,	Manual,	First,	1550000
+Honda Amaze,	White,	Petrol,	20000,	2021,	Manual,	First,	600000
+Toyota Fortuner	,Black,	Diesel,80000,	2016,	Automatic,	Second	,3200000
+Renault Duster	,Grey	,Diesel	,60000,	2017	,Manual	,First,	900000

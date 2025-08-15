@@ -1,0 +1,41 @@
+{
+  "car_name": [
+    "Ford EcoSport",
+    "Honda Amaze",
+    "Honda City",
+    "Hyundai Creta",
+    "Hyundai i20",
+    "Jeep Compass",
+    "Kia Seltos",
+    "MG Hector",
+    "Mahindra XUV500",
+    "Maruti Baleno",
+    "Maruti Swift",
+    "Nissan Magnite",
+    "Renault Duster",
+    "Renault Kwid",
+    "Skoda Superb",
+    "Tata Harrier",
+    "Tata Nexon",
+    "Toyota Fortuner",
+    "Toyota Innova Crysta",
+    "Volkswagen Polo"
+  ],
+  "car_color": [
+    "Black",
+    "Blue",
+    "Grey",
+    "Orange",
+    "Red",
+    "Silver",
+    "White"
+  ],
+  "fuel_type": [
+    "Diesel",
+    "Petrol"
+  ],
+  "owner_type": [
+    "First",
+    "Second"
+  ]
+}
